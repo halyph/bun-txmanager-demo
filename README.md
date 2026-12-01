@@ -85,10 +85,15 @@ Other things that are left as they are on purpose:
 Requires Go 1.27+ and a running Docker daemon (Docker Desktop, Colima, ...).
 
 ```sh
-go test ./...                      # unit + integration (starts postgres:18-alpine once)
-go test -short ./...               # unit tests only, no Docker
-TXDEMO_LOG_SQL=1 go test -v -run TestOrder_PlaceOrder_Oversell ./pkg/service/
-                                   # print SQL, including BEGIN / COMMIT / ROLLBACK
+make                               # list targets
+make test                          # unit + integration (starts postgres:18-alpine once)
+make test-unit                     # unit tests only, no Docker
+make test-sql                      # print SQL, including BEGIN / COMMIT / ROLLBACK
+make test-sql SQL_RUN=TestCurrent_NestedRunTx
+                                   # e.g. shows BEGIN, BEGIN, COMMIT (inner), ROLLBACK (outer)
+make check                         # fmt-check + vet + all tests
 ```
+
+Without make: `go test ./...`, `go test -short ./...`, and `TXDEMO_LOG_SQL=1 go test -v -run <Test> ./pkg/service/`.
 
 testcontainers finds the Docker socket on its own; it was verified on Colima (Docker 29.5.2) without extra settings.
