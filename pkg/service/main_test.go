@@ -13,10 +13,10 @@ import (
 	"github.com/testcontainers/testcontainers-go/modules/postgres"
 	"github.com/uptrace/bun"
 
-	"example.com/txdemo/pkg/db"
-	"example.com/txdemo/pkg/db/bundb"
-	"example.com/txdemo/pkg/repository"
-	"example.com/txdemo/pkg/service"
+	"github.com/halyph/bun-txmanager-demo/pkg/db"
+	"github.com/halyph/bun-txmanager-demo/pkg/db/bundb"
+	"github.com/halyph/bun-txmanager-demo/pkg/repository"
+	"github.com/halyph/bun-txmanager-demo/pkg/service"
 )
 
 // One PostgreSQL container is shared by all integration tests in this package.

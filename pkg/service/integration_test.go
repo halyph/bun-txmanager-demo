@@ -8,10 +8,10 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"example.com/txdemo/pkg/db"
-	"example.com/txdemo/pkg/entity"
-	"example.com/txdemo/pkg/repository"
-	"example.com/txdemo/pkg/service"
+	"github.com/halyph/bun-txmanager-demo/pkg/db"
+	"github.com/halyph/bun-txmanager-demo/pkg/entity"
+	"github.com/halyph/bun-txmanager-demo/pkg/repository"
+	"github.com/halyph/bun-txmanager-demo/pkg/service"
 )
 
 // seedBooks adds two books by one author through the service and returns them.

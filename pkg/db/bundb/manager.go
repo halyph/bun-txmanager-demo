@@ -6,7 +6,7 @@ import (
 
 	"github.com/uptrace/bun"
 
-	"example.com/txdemo/pkg/db"
+	"github.com/halyph/bun-txmanager-demo/pkg/db"
 )
 
 type ConnManager struct {

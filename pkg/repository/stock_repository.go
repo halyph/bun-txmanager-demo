@@ -4,9 +4,9 @@ import (
 	"context"
 	"fmt"
 
-	"example.com/txdemo/pkg/db"
-	"example.com/txdemo/pkg/db/bundb"
-	"example.com/txdemo/pkg/entity"
+	"github.com/halyph/bun-txmanager-demo/pkg/db"
+	"github.com/halyph/bun-txmanager-demo/pkg/db/bundb"
+	"github.com/halyph/bun-txmanager-demo/pkg/entity"
 )
 
 type StockRepository struct{}

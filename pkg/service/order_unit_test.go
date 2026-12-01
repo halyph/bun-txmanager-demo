@@ -11,11 +11,11 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 
-	"example.com/txdemo/pkg/db"
-	"example.com/txdemo/pkg/db/noopdb"
-	"example.com/txdemo/pkg/entity"
-	"example.com/txdemo/pkg/repository"
-	"example.com/txdemo/pkg/service"
+	"github.com/halyph/bun-txmanager-demo/pkg/db"
+	"github.com/halyph/bun-txmanager-demo/pkg/db/noopdb"
+	"github.com/halyph/bun-txmanager-demo/pkg/entity"
+	"github.com/halyph/bun-txmanager-demo/pkg/repository"
+	"github.com/halyph/bun-txmanager-demo/pkg/service"
 )
 
 type bookRepoMock struct{ mock.Mock }

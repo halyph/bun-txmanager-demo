@@ -23,7 +23,7 @@ pkg/service                services: own the unit of work via Run / RunTx
 ```
 
 "Copied as-is" means the only change is the import path (now
-`example.com/txdemo/pkg/db`).
+`github.com/halyph/bun-txmanager-demo/pkg/db`).
 
 `connect_bun.go` is the one adapted file. The original takes a config struct
 and a logger from internal packages. Here it takes a local `db.Config` (the
@@ -97,3 +97,7 @@ make check                         # fmt-check + vet + all tests
 Without make: `go test ./...`, `go test -short ./...`, and `TXDEMO_LOG_SQL=1 go test -v -run <Test> ./pkg/service/`.
 
 testcontainers finds the Docker socket on its own; it was verified on Colima (Docker 29.5.2) without extra settings.
+
+## License
+
+MIT, see [LICENSE](LICENSE).

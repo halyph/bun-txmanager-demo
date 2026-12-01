@@ -1,4 +1,4 @@
-module example.com/txdemo
+module github.com/halyph/bun-txmanager-demo
 
 go 1.27.3
 

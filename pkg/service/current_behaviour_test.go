@@ -13,8 +13,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"example.com/txdemo/pkg/db"
-	"example.com/txdemo/pkg/entity"
+	"github.com/halyph/bun-txmanager-demo/pkg/db"
+	"github.com/halyph/bun-txmanager-demo/pkg/entity"
 )
 
 func authorExists(t *testing.T, s services, name string) bool {

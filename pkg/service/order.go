@@ -5,8 +5,8 @@ import (
 	"errors"
 	"fmt"
 
-	"example.com/txdemo/pkg/db"
-	"example.com/txdemo/pkg/entity"
+	"github.com/halyph/bun-txmanager-demo/pkg/db"
+	"github.com/halyph/bun-txmanager-demo/pkg/entity"
 )
 
 var (
