@@ -6,6 +6,8 @@ A small, runnable reference for a callback-style transaction manager on top of [
 - A sample bookstore service shows the typical service → repository combinations: reads, writes, write-then-read, and many writes in one transaction.
 - Tests run against a real PostgreSQL 18 in Docker (testcontainers-go) and **pin down how the manager behaves today**, including its known gaps.
 
+> **Scope.** This repo demonstrates one convention: repositories take the connection explicitly, `(ctx, conn, ...)`, and services own the transaction via a callback. It is **not** an implementation guide. The types, the manager internals, `Extract` and `noopdb` have known gaps (see [Known gaps](#known-gaps-left-as-they-are-on-purpose)) and should not be copied.
+
 ## Quick start
 
 Requirements: Go 1.27+, and a running Docker daemon (Docker Desktop, Colima, ...).
